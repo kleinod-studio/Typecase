@@ -19,11 +19,14 @@
       <li>Images in the text, shown in the editor, with size, alignment, caption and alternative text</li>
       <li>Colored pills that fold the Markdown of images, links and footnotes while you write</li>
       <li>Footnotes written right in the text, and an outline of the headings to jump to</li>
+      <li>Tables whose columns line up as you type</li>
+      <li>Comments to yourself while revising, left out of the export or kept in the margin of a Word document</li>
       <li>Writing goals with progress rings, keywords, notes and attachments per sheet</li>
       <li>Spell checking while you type, offline and in each sheet's language</li>
       <li>Editor themes in light and dark, and your own GtkSourceView themes</li>
       <li>Export single sheets or whole groups to PDF, Word and HTML, with table of contents, cover page and parts</li>
       <li>Export templates from a built-in assistant, or imported as files</li>
+      <li>Templates with fields that sheets fill in, such as the recipient of a letter, and a built-in letter after DIN 5008</li>
     </ul>
     <p>Typecase works completely offline and collects no data.</p>
   </description>
@@ -105,6 +108,20 @@
   </screenshots>
   <!-- Release notes stay in English (translate="no"), so that a release brings no extra work for translators. -->
   <releases>
+    <release version="1.4.0" date="2026-12-20">
+      <url type="details">https://github.com/kleinod-studio/Typecase/releases/tag/v1.4.0</url>
+      <description translate="no">
+        <p>Tables, comments and template fields.</p>
+        <ul>
+          <li>Tables: columns line up on screen as you type; Ctrl+Shift+T inserts one, Tab moves between cells, and rows and columns are added or removed from the context menu or the + buttons</li>
+          <li>Comments: leave yourself notes on a passage with Ctrl+Alt+M, jump between them with Ctrl+Alt+Page Down and Page Up; they are left out of the export or kept in the margin of a Word document</li>
+          <li>Template fields: a template can ask for fields such as sender, recipient and subject, which sheets fill in; the template assistant adds them, and a new template, Letter (DIN 5008), uses them</li>
+          <li>A sheet can keep links to web pages as attachments; the notes tab is now called Context</li>
+          <li>On Omarchy, the editor and window follow the colors of the desktop's current theme</li>
+          <li>After leaving the group view, the header shows the sheet's word count again</li>
+        </ul>
+      </description>
+    </release>
     <release version="1.3.0" date="2026-11-20">
       <url type="details">https://github.com/kleinod-studio/Typecase/releases/tag/v1.3.0</url>
       <description translate="no">

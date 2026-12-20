@@ -77,7 +77,9 @@ Ideas for after 1.0:
 - [ ] Touch support for tablets, convertible laptops and Linux phones: test and refine dragging, context menus and text selection by touch, then list Typecase as adaptive in software centers ([testers wanted](https://github.com/kleinod-studio/Typecase/issues/4))
 - [x] Template assistant: create an export template for PDF, Word and HTML from a starting point and a few settings, and change it later, without files or AI
 - [x] Template fields: a template names the fields it needs (for a letter: sender, recipient, subject), and the properties pane shows them as input rows for sheets that use it; they are saved in the front matter and placed by the template on export, so the editor holds only the text. Fields can be added in the template assistant, and a built-in letter template follows DIN 5008 ([share your ideas](https://github.com/kleinod-studio/Typecase/issues/3))
-- [ ] Rendered Markdown preview (live styling covers most of it)
+- [ ] Preview of the export: a view beside the editor, shown and hidden with a button, that renders the text with the selected template, so you see what the PDF or Word document will look like before exporting
+- [ ] Links between sheets: link from one sheet to another as a plain Markdown link and jump there with Ctrl+click, also after renaming or moving
+- [ ] Import single Markdown files: open a `.md` file from anywhere, or drag it into the library, and it is copied in as a sheet
 - [x] Custom icons and colors for sheets and groups in the library, chosen from the GNOME icons and the libadwaita accent colors
 - [x] An Omarchy editor theme: on [Omarchy](https://omarchy.org/), the editor and window take the colors of the desktop's current theme and follow it when it changes
 - [ ] Group templates that set up a writing space in one step (for example a novel with groups for manuscript, characters, places and research)

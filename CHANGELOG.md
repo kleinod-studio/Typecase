@@ -2,8 +2,17 @@
 
 All notable changes to Typecase are listed here. Versions follow [semantic versioning](https://semver.org).
 
-## Unreleased
+## 1.4.0 – 2026-12-20
 
+Tables, comments and template fields, with a built-in letter after DIN 5008.
+
+- Tables: Markdown tables line up their columns on screen as you type, without adding spaces to the text. Ctrl+Shift+T inserts one, Tab and Shift+Tab move from cell to cell (a new row starts after the last cell), and the context menu or the + buttons beside the table add and remove rows and columns. “Tidy Table” pads the cells in the file. In PDF, Word and web page exports, tables are set with lines across, as in books, and follow the alignment of the separator row.
+- Comments: select a passage and press Ctrl+Alt+M to leave yourself a note. A comment folds into a pill, and a speech bubble in the margin shows where it is. Ctrl+Alt+Page Down and Ctrl+Alt+Page Up jump from one to the next, and the context menu removes one. Comments are stored in the `.md` file as CriticMarkup, left out of every export, or, with “Keep Comments”, kept in the margin of a Word document.
+- Template fields: a template can name the fields it needs, for example sender, recipient and subject of a letter. Sheets that use it show them as input rows in the properties pane and store them in the front matter; the template places them on export, so the editor holds only the text. The template assistant can add fields, and the export dialog preselects the sheet's template.
+- A new built-in template, Letter (DIN 5008), for business letters in window envelopes, with sender, recipient, place, date and subject as fields.
+- The `typecase-template` Claude skill and the template guide explain fields.
+- Besides files, a sheet can keep links to web pages as attachments, stored as Markdown links in its front matter and opened with a click. You can drag them in from the browser. The notes tab in the properties pane is now called “Context”.
+- On Omarchy, the editor and the window take the colors of the desktop's current theme and follow it when it changes.
 - After leaving the group view for a single sheet, the header showed 0 words; it shows the sheet's counts again.
 
 ## 1.3.0 – 2026-11-20

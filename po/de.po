@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: typecase\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 23:06+0100\n"
+"POT-Creation-Date: 2026-12-20 21:01+0100\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -93,23 +93,35 @@ msgstr ""
 "Fußnoten direkt im Text und eine Gliederung der Überschriften zum Springen"
 
 #: data/studio.kleinod.Typecase.metainfo.xml.in:22
+msgid "Tables whose columns line up as you type"
+msgstr "Tabellen, deren Spalten sich beim Tippen ausrichten"
+
+#: data/studio.kleinod.Typecase.metainfo.xml.in:23
+msgid ""
+"Comments to yourself while revising, left out of the export or kept in the "
+"margin of a Word document"
+msgstr ""
+"Kommentare an dich selbst beim Überarbeiten, die im Export fehlen oder am "
+"Rand eines Word-Dokuments bleiben"
+
+#: data/studio.kleinod.Typecase.metainfo.xml.in:24
 msgid ""
 "Writing goals with progress rings, keywords, notes and attachments per sheet"
 msgstr ""
 "Schreibziele mit Fortschrittsringen, Schlagwörter, Notizen und Anhänge für "
 "jedes Blatt"
 
-#: data/studio.kleinod.Typecase.metainfo.xml.in:23
+#: data/studio.kleinod.Typecase.metainfo.xml.in:25
 msgid "Spell checking while you type, offline and in each sheet's language"
 msgstr ""
 "Rechtschreibprüfung beim Tippen, offline und in der Sprache des jeweiligen "
 "Blatts"
 
-#: data/studio.kleinod.Typecase.metainfo.xml.in:24
+#: data/studio.kleinod.Typecase.metainfo.xml.in:26
 msgid "Editor themes in light and dark, and your own GtkSourceView themes"
 msgstr "Editor-Themes in hell und dunkel, dazu eigene GtkSourceView-Themes"
 
-#: data/studio.kleinod.Typecase.metainfo.xml.in:25
+#: data/studio.kleinod.Typecase.metainfo.xml.in:27
 msgid ""
 "Export single sheets or whole groups to PDF, Word and HTML, with table of "
 "contents, cover page and parts"
@@ -117,17 +129,25 @@ msgstr ""
 "Export einzelner Blätter oder ganzer Gruppen als PDF, Word und HTML, mit "
 "Inhaltsverzeichnis, Deckblatt und Teilen"
 
-#: data/studio.kleinod.Typecase.metainfo.xml.in:26
+#: data/studio.kleinod.Typecase.metainfo.xml.in:28
 msgid "Export templates from a built-in assistant, or imported as files"
 msgstr ""
 "Export-Vorlagen aus dem eingebauten Assistenten oder als Dateien importiert"
 
-#: data/studio.kleinod.Typecase.metainfo.xml.in:28
+#: data/studio.kleinod.Typecase.metainfo.xml.in:29
+msgid ""
+"Templates with fields that sheets fill in, such as the recipient of a "
+"letter, and a built-in letter after DIN 5008"
+msgstr ""
+"Vorlagen mit Feldern, die Blätter ausfüllen, etwa der Empfänger eines "
+"Briefs, und ein eingebauter Brief nach DIN 5008"
+
+#: data/studio.kleinod.Typecase.metainfo.xml.in:31
 msgid "Typecase works completely offline and collects no data."
 msgstr "Typecase arbeitet vollständig offline und sammelt keine Daten."
 
-#: data/studio.kleinod.Typecase.metainfo.xml.in:51
-#: data/studio.kleinod.Typecase.metainfo.xml.in:79
+#: data/studio.kleinod.Typecase.metainfo.xml.in:54
+#: data/studio.kleinod.Typecase.metainfo.xml.in:82
 msgid ""
 "A sheet with an image and colored pills for links and footnotes, next to the "
 "library"
@@ -135,33 +155,33 @@ msgstr ""
 "Ein Blatt mit einem Bild und farbigen Pillen für Links und Fußnoten, daneben "
 "die Bibliothek"
 
-#: data/studio.kleinod.Typecase.metainfo.xml.in:55
-#: data/studio.kleinod.Typecase.metainfo.xml.in:83
+#: data/studio.kleinod.Typecase.metainfo.xml.in:58
+#: data/studio.kleinod.Typecase.metainfo.xml.in:86
 msgid "Card view: the notes of all chapters as cards"
 msgstr "Kartenansicht: die Notizen aller Kapitel als Karten"
 
-#: data/studio.kleinod.Typecase.metainfo.xml.in:59
-#: data/studio.kleinod.Typecase.metainfo.xml.in:87
+#: data/studio.kleinod.Typecase.metainfo.xml.in:62
+#: data/studio.kleinod.Typecase.metainfo.xml.in:90
 msgid "Size, alignment, caption and alternative text of an image"
 msgstr "Größe, Ausrichtung, Bildunterschrift und Alternativtext eines Bilds"
 
-#: data/studio.kleinod.Typecase.metainfo.xml.in:63
-#: data/studio.kleinod.Typecase.metainfo.xml.in:91
+#: data/studio.kleinod.Typecase.metainfo.xml.in:66
+#: data/studio.kleinod.Typecase.metainfo.xml.in:94
 msgid "The template assistant for export templates"
 msgstr "Der Vorlagen-Assistent für Export-Vorlagen"
 
-#: data/studio.kleinod.Typecase.metainfo.xml.in:67
-#: data/studio.kleinod.Typecase.metainfo.xml.in:95
+#: data/studio.kleinod.Typecase.metainfo.xml.in:70
+#: data/studio.kleinod.Typecase.metainfo.xml.in:98
 msgid "Sheet properties with the writing goal and its progress"
 msgstr "Eigenschaften eines Blatts mit dem Schreibziel und seinem Fortschritt"
 
-#: data/studio.kleinod.Typecase.metainfo.xml.in:71
-#: data/studio.kleinod.Typecase.metainfo.xml.in:99
+#: data/studio.kleinod.Typecase.metainfo.xml.in:74
+#: data/studio.kleinod.Typecase.metainfo.xml.in:102
 msgid "Focus mode with typewriter scrolling and the Paper theme"
 msgstr "Fokus-Modus mit Schreibmaschinen-Modus und dem Theme „Papier“"
 
-#: data/studio.kleinod.Typecase.metainfo.xml.in:75
-#: data/studio.kleinod.Typecase.metainfo.xml.in:103
+#: data/studio.kleinod.Typecase.metainfo.xml.in:78
+#: data/studio.kleinod.Typecase.metainfo.xml.in:106
 msgid "Preferences for font, line width and editor theme"
 msgstr "Einstellungen für Schrift, Zeilenbreite und Editor-Theme"
 
@@ -204,7 +224,7 @@ msgstr ""
 "Die Notizen von „%(name)s“ wurden auch woanders geändert; diese Fassung "
 "liegt als „%(copy)s“ bereit."
 
-#: src/typecase/cards.py:66 src/typecase/sheet_editor.py:1232
+#: src/typecase/cards.py:66 src/typecase/sheet_editor.py:1239
 #, python-format
 msgid "%(name)s (conflict %(date)s)"
 msgstr "%(name)s (Konflikt %(date)s)"
@@ -434,7 +454,7 @@ msgid "Sheets you add to the group appear here one after another."
 msgstr "Blätter, die du der Gruppe hinzufügst, erscheinen hier nacheinander."
 
 #. Translators: file name of an image pasted from the clipboard, without extension
-#: src/typecase/image_dialog.py:15 src/typecase/sheet_editor.py:1026
+#: src/typecase/image_dialog.py:15 src/typecase/sheet_editor.py:1033
 msgid "Image"
 msgstr "Bild"
 
@@ -517,7 +537,7 @@ msgid "Cancel"
 msgstr "Abbrechen"
 
 #: src/typecase/image_preview.py:74 src/typecase/image_preview.py:79
-#: src/typecase/sheet_editor.py:485
+#: src/typecase/sheet_editor.py:492
 msgid "Edit Image…"
 msgstr "Bild bearbeiten …"
 
@@ -764,8 +784,8 @@ msgstr "Nur Dateien und Webadressen können angehängt werden."
 msgid "Only files can be attached."
 msgstr "Nur Dateien können angehängt werden."
 
-#: src/typecase/inspector.py:600 src/typecase/sheet_editor.py:945
-#: src/typecase/sheet_editor.py:1032
+#: src/typecase/inspector.py:600 src/typecase/sheet_editor.py:952
+#: src/typecase/sheet_editor.py:1039
 #, python-format
 msgid "Could not attach “%(name)s”: %(reason)s"
 msgstr "„%(name)s“ konnte nicht angehängt werden: %(reason)s"
@@ -1347,87 +1367,87 @@ msgstr ""
 "{address}\n"
 "Strg+Klick zum Öffnen"
 
-#: src/typecase/sheet_editor.py:451
+#: src/typecase/sheet_editor.py:458
 msgid "No Sheet Open"
 msgstr "Kein Blatt geöffnet"
 
-#: src/typecase/sheet_editor.py:452
+#: src/typecase/sheet_editor.py:459
 msgid "Select a sheet in the library to start writing."
 msgstr "Wähle ein Blatt in der Bibliothek, um zu schreiben."
 
-#: src/typecase/sheet_editor.py:482
+#: src/typecase/sheet_editor.py:489
 msgid "Open Link"
 msgstr "Link öffnen"
 
-#: src/typecase/sheet_editor.py:497
+#: src/typecase/sheet_editor.py:504
 msgid "Add Comment"
 msgstr "Kommentar hinzufügen"
 
-#: src/typecase/sheet_editor.py:498
+#: src/typecase/sheet_editor.py:505
 msgid "Remove Comment"
 msgstr "Kommentar entfernen"
 
-#: src/typecase/sheet_editor.py:511
+#: src/typecase/sheet_editor.py:518
 msgid "Add Row Above"
 msgstr "Zeile darüber einfügen"
 
-#: src/typecase/sheet_editor.py:512
+#: src/typecase/sheet_editor.py:519
 msgid "Add Row Below"
 msgstr "Zeile darunter einfügen"
 
-#: src/typecase/sheet_editor.py:513
+#: src/typecase/sheet_editor.py:520
 msgid "Add Column Left"
 msgstr "Spalte links einfügen"
 
-#: src/typecase/sheet_editor.py:514
+#: src/typecase/sheet_editor.py:521
 msgid "Add Column Right"
 msgstr "Spalte rechts einfügen"
 
-#: src/typecase/sheet_editor.py:515
+#: src/typecase/sheet_editor.py:522
 msgid "Remove Row"
 msgstr "Zeile entfernen"
 
-#: src/typecase/sheet_editor.py:516
+#: src/typecase/sheet_editor.py:523
 msgid "Remove Column"
 msgstr "Spalte entfernen"
 
-#: src/typecase/sheet_editor.py:517
+#: src/typecase/sheet_editor.py:524
 msgid "Tidy Table"
 msgstr "Tabelle ordnen"
 
-#: src/typecase/sheet_editor.py:529
+#: src/typecase/sheet_editor.py:536
 msgid "Add Column"
 msgstr "Spalte hinzufügen"
 
-#: src/typecase/sheet_editor.py:529
+#: src/typecase/sheet_editor.py:536
 msgid "Add Row"
 msgstr "Zeile hinzufügen"
 
-#: src/typecase/sheet_editor.py:723 src/typecase/window.py:350
+#: src/typecase/sheet_editor.py:730 src/typecase/window.py:350
 #: src/typecase/template_dialog.py:44
 msgid "Text"
 msgstr "Text"
 
 #. Translators: title of a column in a newly inserted table
-#: src/typecase/sheet_editor.py:728
+#: src/typecase/sheet_editor.py:735
 #, python-format
 msgid "Column %(number)d"
 msgstr "Spalte %(number)d"
 
-#: src/typecase/sheet_editor.py:918
+#: src/typecase/sheet_editor.py:925
 msgid "Images"
 msgstr "Bilder"
 
-#: src/typecase/sheet_editor.py:923 src/typecase/window.py:482
+#: src/typecase/sheet_editor.py:930 src/typecase/window.py:482
 #: src/typecase/window.py:1547
 msgid "Insert Image"
 msgstr "Bild einfügen"
 
-#: src/typecase/sheet_editor.py:977
+#: src/typecase/sheet_editor.py:984
 msgid "Only images can be inserted into the text."
 msgstr "In den Text lassen sich nur Bilder einfügen."
 
-#: src/typecase/sheet_editor.py:1029 src/typecase/sheet_editor.py:1242
+#: src/typecase/sheet_editor.py:1036 src/typecase/sheet_editor.py:1249
 msgid "could not save"
 msgstr "Speichern fehlgeschlagen"
 
