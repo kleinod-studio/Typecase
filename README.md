@@ -55,6 +55,18 @@ sudo flatpak install ~/Downloads/Typecase-1.4.0-x86_64.flatpak
 
 Bundles don't update by themselves; install the next release the same way. A release on Flathub is planned for later. There is a [video](https://kleinod.studio/typecase/videos/#install-typecase) of this too.
 
+### Arch Linux and derivatives (without Flatpak)
+
+On Arch, CachyOS and similar systems, Typecase can be built as a regular package that uses your system's libraries and takes little space. The package recipe is [`packaging/arch/PKGBUILD`](packaging/arch/PKGBUILD). Pandoc is no longer in Arch's official repositories, so install `pandoc-bin` from the AUR first (for example with `yay -S pandoc-bin`); `python-weasyprint` and the other dependencies come from the official repositories.
+
+```bash
+git clone https://github.com/kleinod-studio/Typecase.git
+cd Typecase/packaging/arch
+makepkg -si
+```
+
+An AUR package is planned, as soon as new AUR accounts can be registered again. Packages for Debian are on the list after that.
+
 ### Spell checking dictionaries
 
 In the Flatpak, the dictionaries come from the GNOME runtime’s language packs, which Flatpak installs only for the languages it is set up for, usually your system's language. For more languages, add them (here German and English) and update:
