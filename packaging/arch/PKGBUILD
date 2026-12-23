@@ -1,0 +1,40 @@
+# Maintainer: Sascha Wübbena <noreply@kleinod.studio>
+pkgname=typecase
+pkgver=1.4.0
+pkgrel=1
+pkgdesc='Calm, native Markdown writing app for GNOME, with plain .md files and export to PDF, Word and HTML'
+arch=('any')
+url='https://kleinod.studio/typecase'
+license=('GPL-3.0-or-later')
+depends=(
+  'python'
+  'python-gobject'
+  'gtk4'
+  'libadwaita'
+  'gtksourceview5'
+  'libspelling'
+  'gdk-pixbuf2'
+  'pandoc-bin'
+  'python-weasyprint'
+)
+makedepends=('meson' 'gettext' 'desktop-file-utils' 'appstream')
+optdepends=(
+  'hunspell-en_us: English spell checking'
+  'hunspell-de: German spell checking'
+)
+source=("$pkgname-$pkgver.tar.gz::https://github.com/kleinod-studio/Typecase/archive/refs/tags/v$pkgver.tar.gz")
+# Fill in with `updpkgsums` before publishing; the hash of the tag's tarball is not known yet.
+sha256sums=('SKIP')
+
+build() {
+  arch-meson "Typecase-$pkgver" build
+  meson compile -C build
+}
+
+check() {
+  meson test -C build --print-errorlogs
+}
+
+package() {
+  meson install -C build --destdir "$pkgdir"
+}
